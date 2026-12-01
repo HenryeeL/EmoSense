@@ -2,6 +2,8 @@
 
 EmoSense 是一个校园心理健康智能体
 
+![EmoSense 系统架构与工作流](docs/images/emosense-architecture.webp)
+
 - 动态路由 RAG：先识别 `CHAT / CONSULT / RISK`，闲聊不查知识库，咨询与风险消息才进入检索增强。
 - SSE 流式输出：`/api/chat/stream` 返回 `text/event-stream`，适合前端做打字机效果。
 - 后台心理状态识别：记录情绪标签、情绪分数、风险等级和置信度，但学生端不展示评估结果。
